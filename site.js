@@ -20,6 +20,17 @@ var CONTACT_EMAIL = "me@darkdorms.com";
 
   if (!SALES_PAUSED) document.querySelectorAll("[data-paused]").forEach(function(el){el.hidden=true});
 
+  /* ---------- thank-you: copy link to share ---------- */
+  var share=$("shareBtn");
+  if(share){
+    share.addEventListener("click",function(){
+      var url="https://darkdorms.com/?utm_source=friend";
+      var done=function(){$("shareDone").hidden=false};
+      if(navigator.share){navigator.share({title:"DarkDorms",text:"This blocks the hallway light under your dorm door.",url:url}).catch(function(){});return;}
+      if(navigator.clipboard){navigator.clipboard.writeText(url).then(done,function(){})}
+    });
+  }
+
   /* ---------- analytics (Vercel Web Analytics), only after cookie consent ---------- */
   var analyticsLoaded=false;
   function loadAnalytics(){

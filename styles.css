@@ -177,3 +177,10 @@ footer a:hover{color:var(--text)}
 .eta{font-size:15px;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 6px;align-items:baseline}
 .eta b{font:700 15px var(--f-body);color:var(--ok);font-variant-numeric:tabular-nums}
 .ctas .eta{grid-column:1 / -1}
+
+/* hero at-a-glance line */
+.quick{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px;grid-column:1 / -1}
+.quick li{font-size:14px;font-weight:600;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:99px;padding:5px 12px}
+/* referral box on thank-you */
+.refer{display:grid;gap:8px;justify-items:center;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px;max-width:420px;width:100%}
+.refer span{color:var(--muted);font-size:14px}
