@@ -1480,10 +1480,14 @@
           "note": "Owners hate surprise declines; a heads-up keeps trust."
         }
       ],
-      "next": "Waiting on Quinn's OK. If OK: Nova and Finn build it.",
+      "next": "Approved by Quinn. Finn + Nova build it, Juno adds tests.",
       "approver": "quinn",
       "island": "bb",
-      "progress": "Waiting on Quinn's OK"
+      "progress": "Approved by Quinn (Maxwell's senior-staff rule, Nov 29), building in test mode",
+      "approval": "approved",
+      "approvedBy": "quinn",
+      "approvedWhy": "Warnings never block a purchase and need no money; Bram's rules W1-W4 and Tess's tests are ready.",
+      "approvedAt": "2026-11-29"
     },
     {
       "id": "q8",
@@ -1504,10 +1508,14 @@
           "note": "Test cases T-A7 to T-A10 are ready."
         }
       ],
-      "next": "Waiting on Quinn's OK. If OK: Pax adds them to the approve-or-decline check.",
+      "next": "Approved by Quinn. Nova adds limits to the card rules, Juno adds tests.",
       "approver": "quinn",
       "island": "bb",
-      "progress": "Waiting on Quinn's OK"
+      "progress": "Approved by Quinn (Maxwell's senior-staff rule, Nov 29), building in test mode",
+      "approval": "approved",
+      "approvedBy": "quinn",
+      "approvedWhy": "Extends the card rules we already built, test mode only; check order matches lib/authorize.ts.",
+      "approvedAt": "2026-11-29"
     },
     {
       "id": "q9",
@@ -1528,10 +1536,14 @@
           "note": "Profit First owners already think this way."
         }
       ],
-      "next": "Waiting on Quinn's OK. If OK: Nova and Finn build it on the ledger's split.",
+      "next": "Approved by Quinn. Nova builds it on the ledger split.",
       "approver": "quinn",
       "island": "bb",
-      "progress": "Waiting on Quinn's OK"
+      "progress": "Approved by Quinn (Maxwell's senior-staff rule, Nov 29), building in test mode",
+      "approval": "approved",
+      "approvedBy": "quinn",
+      "approvedWhy": "The ledger already has split(); this saves the percents so taxes get set aside automatically.",
+      "approvedAt": "2026-11-29"
     },
     {
       "id": "q10",
@@ -1547,10 +1559,14 @@
           "note": "Role rules R1-R3 are written."
         }
       ],
-      "next": "Waiting on Quinn's OK. If OK: Sage and Finn build it, Sage reviews security.",
+      "next": "Approved by Quinn. Sage and Finn build it with the login work.",
       "approver": "quinn",
       "island": "bb",
-      "progress": "Waiting on Quinn's OK"
+      "progress": "Approved by Quinn (Maxwell's senior-staff rule, Nov 29), building in test mode",
+      "approval": "approved",
+      "approvedBy": "quinn",
+      "approvedWhy": "Must exist before any real data; Sage was already assigned login, so this joins that work.",
+      "approvedAt": "2026-11-29"
     }
   ],
   "ideaVerdict": {
