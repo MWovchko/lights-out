@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T05:13:25.556991+00:00",
+ "updated": "2026-11-30T16:40:00Z",
  "biz": {
   "stock": 6,
   "sold": 3,
@@ -297,9 +297,9 @@
    "color": "#2f6fb0",
    "island": "home",
    "status": "scheduled",
-   "statusText": "Daily domain hunt at 10:37 AM. Today: quietdorm.com, roomdim.com",
+   "statusText": "Daily domain hunt at 10:37 AM. Today: budgetfirstcard.com, silentdorm.com",
    "task": "Hunts every day for good, available domain names for your current and possible businesses, checks price, and lists the best finds here. Never buys: registering is your call.",
-   "latest": "Nov 29 hunt: quietdorm.com ($17) fits the sound-first idea; roomdim.com and dormlightblock.com ($17) fit DarkDorms. Nothing bought; registering is Maxwell's call.",
+   "latest": "Nov 30 hunt: budgetfirstcard.com ($17) matches the budget-first card; silentdorm.com ($17) fits sound-first; darkdormdoor.com ($17) fits DarkDorms. Nothing bought; registering is Maxwell's call.",
    "needs": [],
    "thread": "cmsg_01DWJNahrsmHXUPwCMnYHJf4FaPh2rVpFxAhDar1bmLEWC",
    "threadTitle": "Build agent island dashboard",
@@ -1586,6 +1586,36 @@
  ],
  "domainFinds": [
   {
+   "domain": "budgetfirstcard.com",
+   "price": "$17",
+   "idea": "Debt-free budgeting card",
+   "checked": "2026-11-30"
+  },
+  {
+   "domain": "silentdorm.com",
+   "price": "$17",
+   "idea": "Dorm soundproofing",
+   "checked": "2026-11-30"
+  },
+  {
+   "domain": "darkdormdoor.com",
+   "price": "$17",
+   "idea": "DarkDorms light-blocking strips",
+   "checked": "2026-11-30"
+  },
+  {
+   "domain": "moveincrew.com",
+   "price": "$17",
+   "idea": "Dorm move-in help (new idea)",
+   "checked": "2026-11-30"
+  },
+  {
+   "domain": "textbookswap.org",
+   "price": "$16",
+   "idea": "Textbook swap (new idea, .com taken)",
+   "checked": "2026-11-30"
+  },
+  {
    "domain": "quietdorm.com",
    "price": "$17",
    "idea": "Dorm soundproofing",
@@ -1625,36 +1655,6 @@
    "domain": "hushdorm.com",
    "price": "17.00",
    "idea": "dorm soundproofing / sound-first strips",
-   "checked": "2026-11-28"
-  },
-  {
-   "domain": "dormshade.com",
-   "price": "17.00",
-   "idea": "DarkDorms-style dorm door light strips",
-   "checked": "2026-11-28"
-  },
-  {
-   "domain": "dormblackoutdoor.com",
-   "price": "17.00",
-   "idea": "DarkDorms-style dorm door light strips",
-   "checked": "2026-11-28"
-  },
-  {
-   "domain": "envelopecard.org",
-   "price": "16.00",
-   "idea": "the debt-free business budgeting card (.com taken)",
-   "checked": "2026-11-28"
-  },
-  {
-   "domain": "dormtidy.com",
-   "price": "17.00",
-   "idea": "student-run dorm room cleaning (new idea)",
-   "checked": "2026-11-28"
-  },
-  {
-   "domain": "campusbikefix.com",
-   "price": "17.00",
-   "idea": "student bike repair on campus (new idea)",
    "checked": "2026-11-28"
   }
  ],
