@@ -3,12 +3,19 @@
    SALES_PAUSED: true while the Stripe link is turned off. Preorder buttons then
    show a short loading spinner and scroll to the "preorders are paused" note.
    Set it to false when you reactivate the Stripe Payment Link.
-   PAYMENT_LINK: the live $10.99 Stripe Payment Link. Never put the private
-   discount link here. Set the link's confirmation page to redirect to
+   PRICE_MODE: "preorder" sells at $10.99. After 4 new preorders (counted from
+   2026-11-30) it flips to "regular" ($19.99). Flip with
+   `python3 tools/switch-to-regular.py`, which also rewrites the page copy.
+   SPOTS_LEFT: $10.99 preorder spots left (shown on the page).
+   Never put the private discount link here. Both links redirect to
    https://darkdorms.com/thank-you
    ============================================================ */
 var SALES_PAUSED = false;
-var PAYMENT_LINK = "https://buy.stripe.com/dRm5kEdrI0Kcay33ao1oI00";
+var PRICE_MODE = "preorder";
+var SPOTS_LEFT = 4;
+var PREORDER_LINK = "https://buy.stripe.com/dRm5kEdrI0Kcay33ao1oI00"; /* $10.99 */
+var REGULAR_LINK = "https://buy.stripe.com/7sYeVe5ZgcsU49F8uI1oI02";  /* $19.99 */
+var PAYMENT_LINK = PRICE_MODE === "regular" ? REGULAR_LINK : PREORDER_LINK;
 var CONTACT_EMAIL = "me@darkdorms.com";
 
 (function(){
@@ -19,6 +26,14 @@ var CONTACT_EMAIL = "me@darkdorms.com";
   if (/[?&]checkout=complete/.test(location.search)) { location.replace("/thank-you"); return; }
 
   if (!SALES_PAUSED) document.querySelectorAll("[data-paused]").forEach(function(el){el.hidden=true});
+
+  /* ---------- preorder spots left ---------- */
+  document.querySelectorAll("[data-spots]").forEach(function(el){
+    if(PRICE_MODE==="preorder" && !SALES_PAUSED && SPOTS_LEFT>0){
+      el.textContent = SPOTS_LEFT===1 ? "Last spot at $10.99. Then it goes to $19.99." : "Only "+SPOTS_LEFT+" left at $10.99. Then it goes to $19.99.";
+      el.hidden=false;
+    } else el.hidden=true;
+  });
 
   /* ---------- analytics (Vercel Web Analytics), only after cookie consent ---------- */
   var analyticsLoaded=false;
