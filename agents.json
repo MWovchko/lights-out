@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T16:40:00Z",
+ "updated": "2026-12-01T16:40:00Z",
  "biz": {
   "stock": 6,
   "sold": 3,
@@ -297,9 +297,9 @@
    "color": "#2f6fb0",
    "island": "home",
    "status": "scheduled",
-   "statusText": "Daily domain hunt at 10:37 AM. Today: budgetfirstcard.com, silentdorm.com",
+   "statusText": "Daily domain hunt at 10:37 AM. Today: dormhush.com, dormdoordark.com",
    "task": "Hunts every day for good, available domain names for your current and possible businesses, checks price, and lists the best finds here. Never buys: registering is your call.",
-   "latest": "Nov 30 hunt: budgetfirstcard.com ($17) matches the budget-first card; silentdorm.com ($17) fits sound-first; darkdormdoor.com ($17) fits DarkDorms. Nothing bought; registering is Maxwell's call.",
+   "latest": "Dec 1 hunt: dormhush.com ($17) fits sound-first; dormdoordark.com ($17) fits DarkDorms; envelopecard.org ($16) fits the budgeting card. Nothing bought; registering is Maxwell's call.",
    "needs": [],
    "thread": "cmsg_01DWJNahrsmHXUPwCMnYHJf4FaPh2rVpFxAhDar1bmLEWC",
    "threadTitle": "Build agent island dashboard",
@@ -1586,6 +1586,30 @@
  ],
  "domainFinds": [
   {
+   "domain": "dormhush.com",
+   "price": "$17",
+   "idea": "Dorm soundproofing",
+   "checked": "2026-12-01"
+  },
+  {
+   "domain": "dormdoordark.com",
+   "price": "$17",
+   "idea": "DarkDorms light-blocking strips",
+   "checked": "2026-12-01"
+  },
+  {
+   "domain": "envelopecard.org",
+   "price": "$16",
+   "idea": "Debt-free budgeting card (.com taken)",
+   "checked": "2026-12-01"
+  },
+  {
+   "domain": "dormgleam.com",
+   "price": "$17",
+   "idea": "Dorm room cleaning (new idea)",
+   "checked": "2026-12-01"
+  },
+  {
    "domain": "budgetfirstcard.com",
    "price": "$17",
    "idea": "Debt-free budgeting card",
@@ -1632,30 +1656,6 @@
    "price": "$17",
    "idea": "DarkDorms light-blocking strips",
    "checked": "2026-11-29"
-  },
-  {
-   "domain": "budgetcard.org",
-   "price": "$16",
-   "idea": "Debt-free budgeting card",
-   "checked": "2026-11-29"
-  },
-  {
-   "domain": "dormlaundry.org",
-   "price": "$16",
-   "idea": "Dorm laundry pickup",
-   "checked": "2026-11-29"
-  },
-  {
-   "domain": "dormstorage.org",
-   "price": "$16",
-   "idea": "Dorm move-out storage",
-   "checked": "2026-11-29"
-  },
-  {
-   "domain": "hushdorm.com",
-   "price": "17.00",
-   "idea": "dorm soundproofing / sound-first strips",
-   "checked": "2026-11-28"
   }
  ],
  "latestSalesClass": {
