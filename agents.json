@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T16:40:00Z",
+ "updated": "2026-12-02T16:40:00Z",
  "biz": {
   "stock": 6,
   "sold": 3,
@@ -297,9 +297,9 @@
    "color": "#2f6fb0",
    "island": "home",
    "status": "scheduled",
-   "statusText": "Daily domain hunt at 10:37 AM. Today: dormhush.com, dormdoordark.com",
+   "statusText": "Daily domain hunt at 10:37 AM. Today: dormmuffle.com, dormfold.com",
    "task": "Hunts every day for good, available domain names for your current and possible businesses, checks price, and lists the best finds here. Never buys: registering is your call.",
-   "latest": "Dec 1 hunt: dormhush.com ($17) fits sound-first; dormdoordark.com ($17) fits DarkDorms; envelopecard.org ($16) fits the budgeting card. Nothing bought; registering is Maxwell's call.",
+   "latest": "Today's best finds: dormmuffle.com and dormfold.com ($17 each), plus budgetlockcard.com for the budgeting card. I never buy them; that's Maxwell's call.",
    "needs": [],
    "thread": "cmsg_01DWJNahrsmHXUPwCMnYHJf4FaPh2rVpFxAhDar1bmLEWC",
    "threadTitle": "Build agent island dashboard",
@@ -1586,6 +1586,36 @@
  ],
  "domainFinds": [
   {
+   "domain": "dormmuffle.com",
+   "price": "$17",
+   "idea": "Dorm soundproofing",
+   "checked": "2026-12-02"
+  },
+  {
+   "domain": "dormfold.com",
+   "price": "$17",
+   "idea": "Dorm laundry pickup and fold (new idea)",
+   "checked": "2026-12-02"
+  },
+  {
+   "domain": "budgetlockcard.com",
+   "price": "$17",
+   "idea": "Debt-free budgeting card",
+   "checked": "2026-12-02"
+  },
+  {
+   "domain": "dormshadestrip.com",
+   "price": "$17",
+   "idea": "DarkDorms light-blocking strips",
+   "checked": "2026-12-02"
+  },
+  {
+   "domain": "peertutorhub.com",
+   "price": "$17",
+   "idea": "Peer tutoring (new idea)",
+   "checked": "2026-12-02"
+  },
+  {
    "domain": "dormhush.com",
    "price": "$17",
    "idea": "Dorm soundproofing",
@@ -1626,36 +1656,6 @@
    "price": "$17",
    "idea": "DarkDorms light-blocking strips",
    "checked": "2026-11-30"
-  },
-  {
-   "domain": "moveincrew.com",
-   "price": "$17",
-   "idea": "Dorm move-in help (new idea)",
-   "checked": "2026-11-30"
-  },
-  {
-   "domain": "textbookswap.org",
-   "price": "$16",
-   "idea": "Textbook swap (new idea, .com taken)",
-   "checked": "2026-11-30"
-  },
-  {
-   "domain": "quietdorm.com",
-   "price": "$17",
-   "idea": "Dorm soundproofing",
-   "checked": "2026-11-29"
-  },
-  {
-   "domain": "roomdim.com",
-   "price": "$17",
-   "idea": "DarkDorms light-blocking strips",
-   "checked": "2026-11-29"
-  },
-  {
-   "domain": "dormlightblock.com",
-   "price": "$17",
-   "idea": "DarkDorms light-blocking strips",
-   "checked": "2026-11-29"
   }
  ],
  "latestSalesClass": {
