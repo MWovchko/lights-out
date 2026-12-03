@@ -32,6 +32,7 @@ SHARED = [  # header button + og alt on the other pages
   ('href="/#order">Preorder $10.99</a>', 'href="/#order">Order $19.99</a>'),
   ("Text: Sleep in the dark. Even in a dorm. $10.99 preorder.", "Text: Sleep in the dark. Even in a dorm."),
 ]
+EDITS["oru.html"] = list(EDITS["index.html"])  # ORU landing page shares the home page copy
 for f in ["404.html", "privacy.html", "terms.html", "thank-you.html"]:
     EDITS.setdefault(f, []).extend(SHARED)
 
@@ -42,6 +43,6 @@ for f, pairs in EDITS.items():
         if isinstance(old, re.Pattern): s = old.sub(new, s)
         elif old in s: s = s.replace(old, new)
     if s != before: p.write_text(s); changed += 1; print("updated", f)
-left = [f for f in ["index.html","404.html","privacy.html","terms.html","thank-you.html"] if "10.99" in (R/f).read_text()]
+left = [f for f in ["index.html","oru.html","404.html","privacy.html","terms.html","thank-you.html"] if "10.99" in (R/f).read_text()]
 if left: print("WARNING: $10.99 still appears in", left); sys.exit(1)
 print("done," , changed, "files changed")
