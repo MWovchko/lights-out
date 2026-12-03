@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:40:00Z",
+ "updated": "2026-12-03T16:40:00Z",
  "biz": {
   "stock": 6,
   "sold": 3,
@@ -297,9 +297,9 @@
    "color": "#2f6fb0",
    "island": "home",
    "status": "scheduled",
-   "statusText": "Daily domain hunt at 10:37 AM. Today: dormmuffle.com, dormfold.com",
+   "statusText": "Daily domain hunt at 10:37 AM. Today: hallhalo.com, quietdormnights.com",
    "task": "Hunts every day for good, available domain names for your current and possible businesses, checks price, and lists the best finds here. Never buys: registering is your call.",
-   "latest": "Today's best finds: dormmuffle.com and dormfold.com ($17 each), plus budgetlockcard.com for the budgeting card. I never buy them; that's Maxwell's call.",
+   "latest": "Today's best finds: hallhalo.com and quietdormnights.com ($17 each), plus budgetfirstspend.com for the budgeting card. I never buy them; that's Maxwell's call.",
    "needs": [],
    "thread": "cmsg_01DWJNahrsmHXUPwCMnYHJf4FaPh2rVpFxAhDar1bmLEWC",
    "threadTitle": "Build agent island dashboard",
@@ -1586,6 +1586,36 @@
  ],
  "domainFinds": [
   {
+   "domain": "hallhalo.com",
+   "price": "$17",
+   "idea": "DarkDorms light-blocking strips",
+   "checked": "2026-12-03"
+  },
+  {
+   "domain": "quietdormnights.com",
+   "price": "$17",
+   "idea": "Dorm soundproofing",
+   "checked": "2026-12-03"
+  },
+  {
+   "domain": "budgetfirstspend.com",
+   "price": "$17",
+   "idea": "Debt-free budgeting card",
+   "checked": "2026-12-03"
+  },
+  {
+   "domain": "dormmovehelpers.com",
+   "price": "$17",
+   "idea": "Dorm move-in/move-out help (new idea)",
+   "checked": "2026-12-03"
+  },
+  {
+   "domain": "campuslaundryrun.com",
+   "price": "$17",
+   "idea": "Campus laundry pickup (new idea)",
+   "checked": "2026-12-03"
+  },
+  {
    "domain": "dormmuffle.com",
    "price": "$17",
    "idea": "Dorm soundproofing",
@@ -1626,36 +1656,6 @@
    "price": "$17",
    "idea": "DarkDorms light-blocking strips",
    "checked": "2026-12-01"
-  },
-  {
-   "domain": "envelopecard.org",
-   "price": "$16",
-   "idea": "Debt-free budgeting card (.com taken)",
-   "checked": "2026-12-01"
-  },
-  {
-   "domain": "dormgleam.com",
-   "price": "$17",
-   "idea": "Dorm room cleaning (new idea)",
-   "checked": "2026-12-01"
-  },
-  {
-   "domain": "budgetfirstcard.com",
-   "price": "$17",
-   "idea": "Debt-free budgeting card",
-   "checked": "2026-11-30"
-  },
-  {
-   "domain": "silentdorm.com",
-   "price": "$17",
-   "idea": "Dorm soundproofing",
-   "checked": "2026-11-30"
-  },
-  {
-   "domain": "darkdormdoor.com",
-   "price": "$17",
-   "idea": "DarkDorms light-blocking strips",
-   "checked": "2026-11-30"
   }
  ],
  "latestSalesClass": {
